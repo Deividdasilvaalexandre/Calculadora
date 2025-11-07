@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./prog_cal_fin.js"defer></script>
+    <title>Cálculo para Valor com Prestações</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./prog_cal_apli.html">Aplicações</a>
+            <a href="./prog_cal_cap.html">Capital</a>
+            <a href="./prog_cal_fin.html">Financiamento</a>
+        </nav>
+    </header>
+    <label for="meses">Digite a quantidade de meses</label><br>
+    <input type="text" id="meses"><br><br>
+    
+    <label for="juros">Digite o valor dos juros</label><br>
+    <input type="text" id="juros"><br><br>
+
+    <label for="prestacao">Digite o valor das prestações</label><br>
+    <input type="text" id="prestacao"><br><br>
+    <br>
+    <button onclick="principal()">Calcular</button>
+    <div id="res"></div>
+</body>
+</html>
